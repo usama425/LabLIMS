@@ -11,7 +11,7 @@ add_to_apps_screen = [
 		"name": "lab_lims",
 		"logo": "/assets/lab_lims/images/lablims-logo.svg",
 		"title": "LabLIMS",
-		"route": "/desk/lablims",
+		"route": "/app/lablims",
 		"has_permission": "lab_lims.utils.roles.has_app_permission",
 	}
 ]
