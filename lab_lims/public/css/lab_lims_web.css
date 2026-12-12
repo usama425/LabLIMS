@@ -1,0 +1,8 @@
+/* LabLIMS report portal */
+.lims-web { max-width: 860px; margin: 24px auto; }
+.lims-web .lims-box { border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px 18px; margin: 14px 0; background: #fff; }
+.lims-web table.lims-res { width: 100%; border-collapse: collapse; }
+.lims-web table.lims-res th, .lims-web table.lims-res td { padding: 7px 8px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+.lims-web .lims-flag { font-weight: 700; color: #b45309; }
+.lims-web .lims-flag.crit { color: #fff; background: #dc2626; padding: 0 5px; border-radius: 4px; }
+.lims-web .lims-muted { color: #6b7280; font-size: 13px; }

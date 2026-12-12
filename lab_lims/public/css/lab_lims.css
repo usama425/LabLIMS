@@ -1,0 +1,43 @@
+/* LabLIMS desk styles */
+.lims-kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.lims-kpi { display: block; padding: 14px 16px; border-radius: 10px; background: var(--card-bg); border: 1px solid var(--border-color); color: var(--text-color); text-decoration: none !important; }
+a.lims-kpi[href]:hover { border-color: var(--primary); }
+.lims-kpi-value { font-size: 20px; font-weight: 700; line-height: 1.2; }
+.lims-kpi-label { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+.lims-kpi.green .lims-kpi-value { color: var(--green-600); }
+.lims-kpi.orange .lims-kpi-value { color: var(--orange-600); }
+.lims-kpi.red .lims-kpi-value { color: var(--red-600); }
+.lims-kpi.blue .lims-kpi-value { color: var(--blue-600); }
+.lims-panel { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; }
+.lims-panel h5 { margin: 0 0 10px; font-weight: 600; }
+.lims-table { width: 100%; font-size: 12.5px; }
+.lims-table th { color: var(--text-muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--border-color); }
+.lims-table td { padding: 6px 8px; border-bottom: 1px solid var(--border-color); vertical-align: top; }
+.lims-table .num { text-align: right; white-space: nowrap; }
+.lims-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.lims-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 900px) { .lims-grid-2, .lims-grid-3 { grid-template-columns: 1fr; } }
+.lims-muted { color: var(--text-muted); }
+.lims-empty { color: var(--text-muted); padding: 18px; text-align: center; }
+.lims-pass { color: var(--green-600); font-weight: 600; }
+.lims-fail { color: var(--red-600); font-weight: 600; }
+.lims-plan td { padding: 3px 10px 3px 0; }
+.lims-plan th { padding: 3px 10px 3px 0; color: var(--text-muted); font-weight: 500; }
+.lims-progress { height: 8px; border-radius: 4px; background: var(--subtle-fg); overflow: hidden; }
+.lims-progress > div { height: 100%; background: var(--primary); }
+.lims-progress.green > div { background: var(--green-500); }
+.lims-progress.orange > div { background: var(--orange-500); }
+.lims-progress.red > div { background: var(--red-500); }
+/* bench: result entry grid */
+.lims-bench table { border-collapse: collapse; width: 100%; }
+.lims-bench th, .lims-bench td { border: 1px solid var(--border-color); padding: 4px 6px; font-size: 12px; vertical-align: middle; }
+.lims-bench th { background: var(--subtle-fg); position: sticky; top: 0; z-index: 1; }
+.lims-bench input.lims-val { width: 90px; padding: 2px 6px; font-family: monospace; }
+.lims-bench .lims-flag { font-weight: 700; margin-left: 4px; }
+.lims-bench .lims-flag.H, .lims-bench .lims-flag.L, .lims-bench .lims-flag.A { color: var(--orange-600); }
+.lims-bench .lims-flag.HH, .lims-bench .lims-flag.LL { color: #fff; background: var(--red-600); padding: 0 4px; border-radius: 4px; }
+.lims-bench .lims-range { color: var(--text-muted); font-size: 11px; }
+.lims-bench tr.lims-done td { background: var(--green-50, #f0fdf4); }
+.lims-scan { display: flex; gap: 8px; margin-bottom: 12px; }
+.lims-scan input { font-size: 18px; font-family: monospace; }
+.lims-chart-note { color: var(--text-muted); font-size: 12px; }

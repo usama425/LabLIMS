@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LabLIMS">
+	<rect width="64" height="64" rx="14" fill="#7c3aed"/>
+	<path d="M26 14h12M28 14v14L17 46a4 4 0 0 0 3.5 6h23a4 4 0 0 0 3.5-6L36 28V14" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+	<path d="M21 40h22" stroke="#fff" stroke-width="3"/>
+	<circle cx="29" cy="45" r="2" fill="#fff"/><circle cx="36" cy="47" r="1.6" fill="#fff"/>
+</svg>
