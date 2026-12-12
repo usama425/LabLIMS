@@ -17,7 +17,7 @@ def execute(filters=None):
 		f"""select r.name, r.test, r.department, r.status, r.patient_name, r.sample, r.has_critical, o.priority, o.received_at, o.due_at, o.tat_status
 		from `tabLIMS Result` r join `tabLIMS Order` o on o.name = r.order
 		where r.status in ('Pending', 'Entered', 'Verified', 'Amended'){cond}
-		order by field(o.priority, 'STAT', 'Urgent', 'Routine'), o.due_at""",
+		order by case o.priority when 'STAT' then 0 when 'Urgent' then 1 else 2 end, o.due_at""",
 		params,
 		as_dict=True,
 	)
