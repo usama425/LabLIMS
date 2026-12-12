@@ -26,3 +26,15 @@ after_install = "lab_lims.install.after_install"
 after_migrate = "lab_lims.install.after_migrate"
 before_uninstall = "lab_lims.install.before_uninstall"
 before_tests = "lab_lims.install.before_tests"
+
+# Reports reach patients and clients through a private link with a token
+website_route_rules = [{"from_route": "/lab-report/<token>", "to_route": "lab-report"}]
+
+scheduler_events = {
+	# At Risk and Late turnaround flags
+	"hourly": ["lab_lims.tasks.hourly"],
+	# calibrations due, reagent expiry and stock, samples due for disposal
+	"daily": ["lab_lims.tasks.daily"],
+}
+
+jinja = {"methods": ["lab_lims.utils.labels.lims_barcode", "lab_lims.utils.labels.lims_released"]}

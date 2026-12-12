@@ -1,0 +1,92 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-13 01:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sex",
+  "age_from",
+  "age_to",
+  "low",
+  "high",
+  "critical_low",
+  "critical_high",
+  "normal_text"
+ ],
+ "fields": [
+  {
+   "fieldname": "sex",
+   "fieldtype": "Select",
+   "label": "Sex",
+   "options": "Any\nMale\nFemale",
+   "default": "Any",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "age_from",
+   "fieldtype": "Float",
+   "label": "Age From (years)",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "age_to",
+   "fieldtype": "Float",
+   "label": "Age To (years)",
+   "in_list_view": 1,
+   "columns": 1,
+   "description": "Empty: no upper age."
+  },
+  {
+   "fieldname": "low",
+   "fieldtype": "Data",
+   "label": "Low",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "high",
+   "fieldtype": "Data",
+   "label": "High",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "critical_low",
+   "fieldtype": "Data",
+   "label": "Critical Low",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "critical_high",
+   "fieldtype": "Data",
+   "label": "Critical High",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "normal_text",
+   "fieldtype": "Data",
+   "label": "Normal (text results)",
+   "in_list_view": 1,
+   "columns": 3,
+   "description": "Comma-separated, e.g. Negative, Nil."
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-13 01:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "LIMS Setup",
+ "name": "LIMS Reference Range",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
