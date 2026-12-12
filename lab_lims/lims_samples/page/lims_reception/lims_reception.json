@@ -1,0 +1,33 @@
+{
+ "content": null,
+ "creation": "2026-12-13 01:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "scan",
+ "idx": 0,
+ "modified": "2026-12-13 01:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "LIMS Samples",
+ "name": "lims-reception",
+ "owner": "Administrator",
+ "page_name": "lims-reception",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "LIMS Manager"
+  },
+  {
+   "role": "LIMS Receptionist"
+  },
+  {
+   "role": "LIMS Technician"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Sample Reception"
+}
