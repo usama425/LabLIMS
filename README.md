@@ -212,8 +212,8 @@ Attach a CSV to a worklist and press *Import Instrument Results*. Each line hold
 
 ```csv
 sample,code,value
-T26121200012,GLU,104
-T26121200012,CHOL,212
+T26121200013,GLU,104
+T26121200013,CHOL,212
 ```
 
 Lines for samples not on the worklist, or with unknown codes, are skipped and listed in the import log. Calculated analytes are worked out after the import.
