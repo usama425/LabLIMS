@@ -4,12 +4,12 @@ authors = [
     { name = "Usama Abdullah", email = "uabdullah425@gmail.com" }
 ]
 description = "Laboratory information system: patients, clients and orders, barcoded samples with chain of custody, specimen checks and stability, tests and panels with analytes, age and sex reference ranges, calculated results, flags, delta and critical values, worklists with instrument result import, two-step verification and authorisation, amendments, Westgard QC with Levey-Jennings charts, instruments, maintenance and reagent lots, turnaround tracking, lab reports and a secure report portal; ERPNext optional"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 readme = "README.md"
 license = { file = "license.txt" }
 dynamic = ["version"]
 dependencies = [
-    # "frappe~=16.0.0" # Installed and managed by bench.
+    # "frappe~=14.0.0" # Installed and managed by bench.
 ]
 
 [build-system]
@@ -20,7 +20,7 @@ build-backend = "flit_core.buildapi"
 name = "lab_lims"
 
 [tool.bench.frappe-dependencies]
-frappe = ">=16.0.0,<17.0.0"
+frappe = ">=14.0.0,<15.0.0"
 
 [tool.ruff]
 line-length = 110

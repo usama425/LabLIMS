@@ -1,7 +1,7 @@
 frappe.provide("lab_lims");
 
 // where the desk lives: /desk from Frappe v16, /app before
-lab_lims.desk = "/desk";
+lab_lims.desk = "/app";
 
 lab_lims.COLORS = {
 	Ordered: "gray",
