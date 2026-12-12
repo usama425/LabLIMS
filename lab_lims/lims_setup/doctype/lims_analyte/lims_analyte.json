@@ -1,0 +1,200 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:code",
+ "creation": "2026-12-13 01:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "code",
+  "analyte_name",
+  "department",
+  "result_type",
+  "cb_1",
+  "unit",
+  "decimals",
+  "options",
+  "formula",
+  "checks_section",
+  "method",
+  "lis_code",
+  "cb_2",
+  "lod",
+  "delta_limit_pct",
+  "ranges_section",
+  "ranges"
+ ],
+ "fields": [
+  {
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "label": "Code",
+   "reqd": 1,
+   "unique": 1,
+   "bold": 1,
+   "in_list_view": 1,
+   "description": "Short code used in formulas and instrument files."
+  },
+  {
+   "fieldname": "analyte_name",
+   "fieldtype": "Data",
+   "label": "Analyte Name",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "LIMS Department",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "result_type",
+   "fieldtype": "Select",
+   "label": "Result Type",
+   "options": "Numeric\nText\nOption\nCalculated",
+   "default": "Numeric",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "label": "Unit",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "decimals",
+   "fieldtype": "Int",
+   "label": "Decimals",
+   "default": "1"
+  },
+  {
+   "fieldname": "options",
+   "fieldtype": "Small Text",
+   "label": "Options",
+   "description": "One per line.",
+   "depends_on": "eval:doc.result_type==='Option'"
+  },
+  {
+   "fieldname": "formula",
+   "fieldtype": "Data",
+   "label": "Formula",
+   "description": "e.g. {CHOL} - {HDL} - {TG} / 5",
+   "depends_on": "eval:doc.result_type==='Calculated'",
+   "mandatory_depends_on": "eval:doc.result_type==='Calculated'"
+  },
+  {
+   "fieldname": "checks_section",
+   "fieldtype": "Section Break",
+   "label": "Checks"
+  },
+  {
+   "fieldname": "method",
+   "fieldtype": "Data",
+   "label": "Method"
+  },
+  {
+   "fieldname": "lis_code",
+   "fieldtype": "Data",
+   "label": "Instrument Code",
+   "description": "The code instruments use for this analyte in result files."
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lod",
+   "fieldtype": "Float",
+   "label": "Limit of Detection"
+  },
+  {
+   "fieldname": "delta_limit_pct",
+   "fieldtype": "Percent",
+   "label": "Delta Check Limit (%)",
+   "description": "Flag a change from the previous result larger than this."
+  },
+  {
+   "fieldname": "ranges_section",
+   "fieldtype": "Section Break",
+   "label": "Reference Ranges"
+  },
+  {
+   "fieldname": "ranges",
+   "fieldtype": "Table",
+   "label": "Ranges",
+   "options": "LIMS Reference Range",
+   "description": "A matching sex beats Any; the narrowest matching age band wins."
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-13 01:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "LIMS Setup",
+ "name": "LIMS Analyte",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "LIMS Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "LIMS Receptionist",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "LIMS Technician",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "LIMS Pathologist",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "search_fields": "analyte_name,lis_code",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "analyte_name",
+ "track_changes": 1
+}

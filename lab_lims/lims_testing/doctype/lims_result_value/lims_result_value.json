@@ -1,0 +1,106 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-13 01:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "analyte",
+  "analyte_name",
+  "result_type",
+  "value",
+  "unit",
+  "flag",
+  "reference",
+  "previous",
+  "delta_pct",
+  "comment"
+ ],
+ "fields": [
+  {
+   "fieldname": "analyte",
+   "fieldtype": "Link",
+   "label": "Analyte",
+   "options": "LIMS Analyte",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "analyte_name",
+   "fieldtype": "Data",
+   "label": "Analyte Name",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "result_type",
+   "fieldtype": "Data",
+   "label": "Result Type",
+   "hidden": 1
+  },
+  {
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "label": "Value",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "label": "Unit",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "flag",
+   "fieldtype": "Select",
+   "label": "Flag",
+   "options": "\nN\nL\nH\nLL\nHH\nA",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "reference",
+   "fieldtype": "Data",
+   "label": "Reference",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "previous",
+   "fieldtype": "Data",
+   "label": "Previous",
+   "read_only": 1
+  },
+  {
+   "fieldname": "delta_pct",
+   "fieldtype": "Float",
+   "label": "Change (%)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "comment",
+   "fieldtype": "Data",
+   "label": "Comment"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-13 01:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "LIMS Testing",
+ "name": "LIMS Result Value",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

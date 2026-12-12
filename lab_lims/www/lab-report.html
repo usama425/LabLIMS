@@ -1,0 +1,43 @@
+{% extends "templates/web.html" %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block page_content %}
+<div class="lims-web">
+	<p class="lims-muted">{{ brand }}{% if accreditation %} · {{ _("Accreditation {0}").format(accreditation) }}{% endif %}</p>
+	{% if not order %}
+	<h1 style="font-size: 24px;">{{ _("Report not available") }}</h1>
+	<p class="lims-muted">{{ _("This link is not valid or the report has not been released yet. Each email from the laboratory carries a fresh link.") }}</p>
+	{% else %}
+	<h1 style="font-size: 26px; margin-bottom: 4px;">{{ _("Laboratory Report") }}</h1>
+	<div class="lims-box">
+		<div class="row">
+			<div class="col-sm-6"><div class="lims-muted">{{ _("Patient") }}</div><b>{{ order.patient_name | e }}</b> · {{ _(order.sex) if order.sex else "" }}{% if order.age_years %} · {{ _("{0} years").format(order.age_years | int) }}{% endif %}</div>
+			<div class="col-sm-3"><div class="lims-muted">{{ _("Order") }}</div>{{ order.name }}</div>
+			<div class="col-sm-3"><div class="lims-muted">{{ _("Reported") }}</div>{{ frappe.format_value(order.reported_at, {"fieldtype": "Datetime"}) if order.reported_at else _("Partly") }}</div>
+		</div>
+		{% if order.referring_doctor %}<div class="lims-muted" style="margin-top: 6px;">{{ _("Requested by {0}").format(order.referring_doctor | e) }}</div>{% endif %}
+	</div>
+	{% for r in results %}
+	<div class="lims-box">
+		<h3 style="font-size: 17px; margin: 0 0 8px;">{{ r.test_name }} <span class="lims-muted">· {{ r.department }}</span>{% if r.amended_count %} <span class="lims-flag">{{ _("Amended") }}</span>{% endif %}</h3>
+		<table class="lims-res">
+			<tr><th>{{ _("Test") }}</th><th>{{ _("Result") }}</th><th>{{ _("Unit") }}</th><th>{{ _("Reference") }}</th></tr>
+			{% for v in r["values"] %}
+			<tr>
+				<td>{{ v.analyte_name }}</td>
+				<td><b>{{ v.value or "" }}</b>{% if v.flag and v.flag != "N" %} <span class="lims-flag {{ 'crit' if v.flag in ('LL', 'HH') else '' }}">{{ v.flag }}</span>{% endif %}{% if v.comment %}<div class="lims-muted">{{ v.comment }}</div>{% endif %}</td>
+				<td>{{ v.unit or "" }}</td>
+				<td class="lims-muted">{{ v.reference or "" }}</td>
+			</tr>
+			{% endfor %}
+		</table>
+		{% if r.comments %}<p style="margin-top: 8px;">{{ r.comments | e }}</p>{% endif %}
+		<p class="lims-muted" style="margin-top: 6px;">{{ _("Authorised by {0}").format(r.authorised_by_name) }}</p>
+	</div>
+	{% endfor %}
+	<p><a class="btn btn-primary" href="/api/method/lab_lims.api.report_pdf?token={{ token | urlencode }}">{{ _("Download PDF") }}</a></p>
+	{% if footer %}<p class="lims-muted">{{ footer }}</p>{% endif %}
+	{% endif %}
+</div>
+{% endblock %}

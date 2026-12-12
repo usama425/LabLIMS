@@ -1,0 +1,130 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:specimen_name",
+ "creation": "2026-12-13 01:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "specimen_name",
+  "container",
+  "container_colour",
+  "cb_1",
+  "volume_ml",
+  "stability_hours",
+  "storage",
+  "instructions"
+ ],
+ "fields": [
+  {
+   "fieldname": "specimen_name",
+   "fieldtype": "Data",
+   "label": "Specimen Name",
+   "reqd": 1,
+   "unique": 1,
+   "bold": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "container",
+   "fieldtype": "Data",
+   "label": "Container",
+   "in_list_view": 1,
+   "description": "e.g. EDTA tube, plain tube, sterile cup."
+  },
+  {
+   "fieldname": "container_colour",
+   "fieldtype": "Select",
+   "label": "Container Colour",
+   "options": "\nRed\nGold\nLavender\nLight Blue\nGrey\nGreen\nYellow\nSterile\nOther",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "volume_ml",
+   "fieldtype": "Float",
+   "label": "Volume (mL)"
+  },
+  {
+   "fieldname": "stability_hours",
+   "fieldtype": "Float",
+   "label": "Stability Hours",
+   "description": "How long after collection results stay reliable; empty for no limit."
+  },
+  {
+   "fieldname": "storage",
+   "fieldtype": "Select",
+   "label": "Storage",
+   "options": "Room Temperature\nRefrigerated\nFrozen",
+   "default": "Refrigerated"
+  },
+  {
+   "fieldname": "instructions",
+   "fieldtype": "Small Text",
+   "label": "Collection Instructions"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-13 01:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "LIMS Setup",
+ "name": "LIMS Specimen Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "LIMS Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "LIMS Receptionist",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "LIMS Technician",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "LIMS Pathologist",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

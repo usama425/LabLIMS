@@ -1,0 +1,211 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-13 01:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "general_tab",
+  "lab_name",
+  "accreditation",
+  "address",
+  "cb_1",
+  "phone",
+  "email",
+  "currency",
+  "samples_section",
+  "sample_prefix",
+  "retention_days",
+  "cb_2",
+  "stat_cap_hours",
+  "tat_warn_pct",
+  "results_tab",
+  "two_person_rule",
+  "auto_authorise_normal",
+  "block_on_qc_reject",
+  "cb_3",
+  "delta_check",
+  "email_reports",
+  "portal_enabled",
+  "report_footer"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_tab",
+   "fieldtype": "Tab Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "lab_name",
+   "fieldtype": "Data",
+   "label": "Lab Name",
+   "default": "LabLIMS",
+   "description": "Printed on reports and labels."
+  },
+  {
+   "fieldname": "accreditation",
+   "fieldtype": "Data",
+   "label": "Accreditation Number"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "samples_section",
+   "fieldtype": "Section Break",
+   "label": "Samples"
+  },
+  {
+   "fieldname": "sample_prefix",
+   "fieldtype": "Data",
+   "label": "Accession Prefix",
+   "default": "L",
+   "reqd": 1
+  },
+  {
+   "fieldname": "retention_days",
+   "fieldtype": "Int",
+   "label": "Keep Stored Samples for (days)",
+   "default": "7"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "stat_cap_hours",
+   "fieldtype": "Float",
+   "label": "STAT Results within (hours)",
+   "default": "1"
+  },
+  {
+   "fieldname": "tat_warn_pct",
+   "fieldtype": "Percent",
+   "label": "Flag At Risk after (% of the turnaround)",
+   "default": "80"
+  },
+  {
+   "fieldname": "results_tab",
+   "fieldtype": "Tab Break",
+   "label": "Results"
+  },
+  {
+   "fieldname": "two_person_rule",
+   "fieldtype": "Check",
+   "label": "Authorised by Someone Other than the Verifier",
+   "default": "1"
+  },
+  {
+   "fieldname": "auto_authorise_normal",
+   "fieldtype": "Check",
+   "label": "Authorise on Verification When Every Value Is Normal"
+  },
+  {
+   "fieldname": "block_on_qc_reject",
+   "fieldtype": "Check",
+   "label": "Block Verification after a Rejected QC Run",
+   "default": "1",
+   "description": "Results of an analyte cannot be verified on an instrument whose last QC run that day was rejected, unless overridden with a reason."
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delta_check",
+   "fieldtype": "Check",
+   "label": "Compare with Previous Results",
+   "default": "1"
+  },
+  {
+   "fieldname": "email_reports",
+   "fieldtype": "Check",
+   "label": "Email Reports When Released",
+   "default": "1"
+  },
+  {
+   "fieldname": "portal_enabled",
+   "fieldtype": "Check",
+   "label": "Report Portal Links",
+   "default": "1"
+  },
+  {
+   "fieldname": "report_footer",
+   "fieldtype": "Small Text",
+   "label": "Report Footer",
+   "description": "Printed at the end of every report."
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-13 01:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "LIMS Setup",
+ "name": "LabLIMS Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "role": "LIMS Manager",
+   "read": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "role": "LIMS Receptionist",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "LIMS Technician",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "LIMS Pathologist",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
