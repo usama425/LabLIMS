@@ -1,0 +1,7 @@
+{% extends "templates/emails/lab_lims_base.html" %}
+{% block content %}
+<h2 style="font-size: 20px; margin: 10px 0 8px; color: #b91c1c;">{{ _("Critical laboratory value") }}</h2>
+<p>{{ _("Patient {0}, order {1}, test {2}:").format(doc.patient_name | e, doc.order, doc.test) }}</p>
+<ul>{% for v in rows %}<li><b>{{ v.analyte_name }}</b>: {{ v.value }} {{ v.unit or "" }} ({{ v.reference or "" }})</li>{% endfor %}</ul>
+<p>{{ _("The laboratory will also call to confirm.") }}</p>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "templates/emails/lab_lims_base.html" %}
+{% block content %}
+<h2 style="font-size: 20px; margin: 10px 0 8px;">{{ _("Laboratory report ready") }}</h2>
+<p>{{ _("The results for {0} (order {1}) are ready.").format(doc.patient_name | e, doc.name) }}</p>
+{% if amended %}<p><b>{{ _("This report has been amended. Please use it in place of any earlier copy.") }}</b></p>{% else %}{{ "" }}{% endif %}
+{% if link %}{% with url=link, button=_("View the Report") %}{% include "templates/emails/lab_lims_button.html" %}{% endwith %}{% else %}{{ "" }}{% endif %}
+<p style="font-size: 12px; color: #6b7280;">{{ _("Results should be read by a qualified health professional together with the clinical picture.") }}</p>
+{% endblock %}
