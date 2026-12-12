@@ -80,3 +80,10 @@ lab_lims.table = (columns, rows, empty) => {
 // call a whitelisted method of a saved document (from pages that do not hold the form)
 lab_lims.doc_call = (doctype, name, method, args) =>
 	frappe.xcall("run_doc_method", { dt: doctype, dn: name, method, args: JSON.stringify(args || {}) });
+
+lab_lims.camera = (on_scan) => {
+	if (!frappe.ui.Scanner) return frappe.msgprint(__("Camera scanning needs a newer Frappe."));
+	new frappe.ui.Scanner({ dialog: true, multiple: false, on_scan: (r) => on_scan(r.decodedText) });
+};
+
+lab_lims.flag = (f) => (f && f !== "N" ? `<span class="lims-flag ${lab_lims.e(f)}">${lab_lims.e(f)}</span>` : "");
