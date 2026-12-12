@@ -33,7 +33,7 @@ def alert(users, subject: str, doctype: str, name: str) -> None:
 
 def send(recipients, subject: str, template: str, args: dict, reference=None) -> bool:
 	recipients = [r for r in dict.fromkeys(recipients or []) if r]
-	if not recipients:
+	if not recipients or frappe.flags.lab_lims_demo:
 		return False
 	frappe.sendmail(
 		recipients=recipients,
