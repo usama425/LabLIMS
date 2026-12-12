@@ -1,0 +1,442 @@
+{
+ "charts": [
+  {
+   "chart_name": "LIMS Samples Received per Day",
+   "label": "Samples Received per Day"
+  },
+  {
+   "chart_name": "LIMS Results Authorised per Day",
+   "label": "Results Authorised per Day"
+  },
+  {
+   "chart_name": "LIMS Results by Department",
+   "label": "Results by Department"
+  },
+  {
+   "chart_name": "LIMS QC Runs by Status",
+   "label": "QC Runs by Status"
+  }
+ ],
+ "content": "[{\"id\": \"limsw000000\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Today</b></span>\", \"col\": 12}}, {\"id\": \"limsw000001\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"LIMS Samples Received Today\", \"col\": 4}}, {\"id\": \"limsw000002\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"LIMS Awaiting Collection\", \"col\": 4}}, {\"id\": \"limsw000003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"LIMS Results to Verify\", \"col\": 4}}, {\"id\": \"limsw000004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"LIMS Results to Authorise\", \"col\": 4}}, {\"id\": \"limsw000005\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"LIMS Late Orders\", \"col\": 4}}, {\"id\": \"limsw000006\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"LIMS QC Rejections Today\", \"col\": 4}}, {\"id\": \"limsw000007\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"limsw000008\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sample Reception\", \"col\": 3}}, {\"id\": \"limsw000009\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Bench\", \"col\": 3}}, {\"id\": \"limsw000010\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"QC Chart\", \"col\": 3}}, {\"id\": \"limsw000011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Orders\", \"col\": 3}}, {\"id\": \"limsw000012\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Samples\", \"col\": 3}}, {\"id\": \"limsw000013\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Results\", \"col\": 3}}, {\"id\": \"limsw000014\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"limsw000015\", \"type\": \"chart\", \"data\": {\"chart_name\": \"LIMS Samples Received per Day\", \"col\": 6}}, {\"id\": \"limsw000016\", \"type\": \"chart\", \"data\": {\"chart_name\": \"LIMS Results Authorised per Day\", \"col\": 6}}, {\"id\": \"limsw000017\", \"type\": \"chart\", \"data\": {\"chart_name\": \"LIMS Results by Department\", \"col\": 6}}, {\"id\": \"limsw000018\", \"type\": \"chart\", \"data\": {\"chart_name\": \"LIMS QC Runs by Status\", \"col\": 6}}, {\"id\": \"limsw000019\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"limsw000020\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reports and Masters</b></span>\", \"col\": 12}}, {\"id\": \"limsw000021\", \"type\": \"card\", \"data\": {\"card_name\": \"Reception\", \"col\": 4}}, {\"id\": \"limsw000022\", \"type\": \"card\", \"data\": {\"card_name\": \"Testing\", \"col\": 4}}, {\"id\": \"limsw000023\", \"type\": \"card\", \"data\": {\"card_name\": \"Quality\", \"col\": 4}}, {\"id\": \"limsw000024\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"limsw000025\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-12-13 01:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "healthcare",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "LabLIMS",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reception",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sample Reception",
+   "link_count": 0,
+   "link_to": "lims-reception",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Patient",
+   "link_count": 0,
+   "link_to": "LIMS Patient",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Order",
+   "link_count": 0,
+   "link_to": "LIMS Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sample",
+   "link_count": 0,
+   "link_to": "LIMS Sample",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Client",
+   "link_count": 0,
+   "link_to": "LIMS Client",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Testing",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bench",
+   "link_count": 0,
+   "link_to": "lims-bench",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Result",
+   "link_count": 0,
+   "link_to": "LIMS Result",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Worklist",
+   "link_count": 0,
+   "link_to": "LIMS Worklist",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Quality",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "QC Chart",
+   "link_count": 0,
+   "link_to": "lims-qc-chart",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "QC Material",
+   "link_count": 0,
+   "link_to": "LIMS QC Material",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "QC Run",
+   "link_count": 0,
+   "link_to": "LIMS QC Run",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Instrument",
+   "link_count": 0,
+   "link_to": "LIMS Instrument",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Maintenance Log",
+   "link_count": 0,
+   "link_to": "LIMS Maintenance Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reagent Lot",
+   "link_count": 0,
+   "link_to": "LIMS Reagent Lot",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LabSettings",
+   "link_count": 0,
+   "link_to": "LabLIMS Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Test",
+   "link_count": 0,
+   "link_to": "LIMS Test",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Analyte",
+   "link_count": 0,
+   "link_to": "LIMS Analyte",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Specimen Type",
+   "link_count": 0,
+   "link_to": "LIMS Specimen Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Department",
+   "link_count": 0,
+   "link_to": "LIMS Department",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 7,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "TAT Analysis",
+   "link_count": 0,
+   "link_to": "LIMS TAT Analysis",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Pending Work",
+   "link_count": 0,
+   "link_to": "LIMS Pending Work",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Critical Values",
+   "link_count": 0,
+   "link_to": "LIMS Critical Values",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Sample Rejections",
+   "link_count": 0,
+   "link_to": "LIMS Sample Rejections",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Test Volume",
+   "link_count": 0,
+   "link_to": "LIMS Test Volume",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "QC Summary",
+   "link_count": 0,
+   "link_to": "LIMS QC Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Reagent Expiry",
+   "link_count": 0,
+   "link_to": "LIMS Reagent Expiry",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-13 01:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "LIMS Testing",
+ "name": "LabLIMS",
+ "number_cards": [
+  {
+   "label": "Samples Received Today",
+   "number_card_name": "LIMS Samples Received Today"
+  },
+  {
+   "label": "Awaiting Collection",
+   "number_card_name": "LIMS Awaiting Collection"
+  },
+  {
+   "label": "Results to Verify",
+   "number_card_name": "LIMS Results to Verify"
+  },
+  {
+   "label": "Results to Authorise",
+   "number_card_name": "LIMS Results to Authorise"
+  },
+  {
+   "label": "Late Orders",
+   "number_card_name": "LIMS Late Orders"
+  },
+  {
+   "label": "QC Rejections Today",
+   "number_card_name": "LIMS QC Rejections Today"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "LIMS Manager"
+  },
+  {
+   "role": "LIMS Receptionist"
+  },
+  {
+   "role": "LIMS Technician"
+  },
+  {
+   "role": "LIMS Pathologist"
+  }
+ ],
+ "sequence_id": 31.0,
+ "shortcuts": [
+  {
+   "color": "Purple",
+   "doc_view": "",
+   "label": "Sample Reception",
+   "link_to": "lims-reception",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Bench",
+   "link_to": "lims-bench",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "label": "QC Chart",
+   "link_to": "lims-qc-chart",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Orders",
+   "link_to": "LIMS Order",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Samples",
+   "link_to": "LIMS Sample",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Results",
+   "link_to": "LIMS Result",
+   "stats_filter": "",
+   "type": "DocType"
+  }
+ ],
+ "title": "LabLIMS"
+}
