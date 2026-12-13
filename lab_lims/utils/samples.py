@@ -108,7 +108,7 @@ def refresh_order(order: str) -> None:
 		status = "Partly Reported"
 	elif any(s in ("Received", "Entered", "Verified") for s in states):
 		status = "In Progress"
-	elif any(s not in ("Awaiting Collection",) for s in samples):
+	elif any(s != "Awaiting Collection" for s in samples):
 		status = "Collected"
 	else:
 		status = "Ordered"
