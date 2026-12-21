@@ -216,10 +216,11 @@ def receive(doc, condition: str = "Acceptable", note: str | None = None) -> dict
 		order.db_set("received_at", doc.received_at)
 	from lab_lims.utils import results
 
-	opened = []
-	for row in order.tests:
-		if row.sample == doc.name and row.status == "Pending":
-			opened.append(results.open_result(order, row, doc))
+	opened = [
+		results.open_result(order, row, doc)
+		for row in order.tests
+		if row.sample == doc.name and row.status == "Pending"
+	]
 	refresh_order(order.name)
 	return {"sample": doc.name, "status": "Received", "results": opened, "tests": doc.tests_summary}
 
